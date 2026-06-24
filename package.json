@@ -1,0 +1,12 @@
+{
+  "name": "east-africa-validator-20260624",
+  "version": "1.0.0",
+  "description": "Lightweight JS library to validate and format East African phone numbers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["phone", "validation", "kenya", "tanzania", "uganda", "rwanda", "east-africa"],
+  "author": "",
+  "license": "MIT"
+}
